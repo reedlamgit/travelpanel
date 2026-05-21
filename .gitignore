@@ -1,0 +1,36 @@
+.DS_Store
+**/.DS_Store
+
+# Local environment and secrets
+.env
+*.env
+!*.env.example
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage/
+backend/.venv/
+*.egg-info/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+*.tsbuildinfo
+
+# Build outputs and logs
+dist/
+build/
+*.log
+
+# Local editor/OS noise
+.idea/
+.vscode/

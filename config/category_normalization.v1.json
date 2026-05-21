@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "slug": "food-dining",
+      "label": "Food & Dining",
+      "label_zh_hant": "美食餐飲",
+      "order": 1
+    },
+    {
+      "slug": "snacks-souvenirs",
+      "label": "Snacks & Souvenirs",
+      "label_zh_hant": "零食伴手禮",
+      "order": 2
+    },
+    {
+      "slug": "fashion-apparel",
+      "label": "Fashion & Apparel",
+      "label_zh_hant": "服飾穿搭",
+      "order": 3
+    },
+    {
+      "slug": "accessories-bags",
+      "label": "Accessories & Bags",
+      "label_zh_hant": "配件包款",
+      "order": 4
+    },
+    {
+      "slug": "beauty-wellness",
+      "label": "Beauty & Wellness",
+      "label_zh_hant": "美妝保健",
+      "order": 5
+    },
+    {
+      "slug": "home-lifestyle",
+      "label": "Home & Lifestyle",
+      "label_zh_hant": "居家生活",
+      "order": 6
+    },
+    {
+      "slug": "shopping-spots",
+      "label": "Shopping Spots",
+      "label_zh_hant": "購物地點",
+      "order": 7
+    },
+    {
+      "slug": "attractions-experiences",
+      "label": "Attractions & Experiences",
+      "label_zh_hant": "景點體驗",
+      "order": 8
+    },
+    {
+      "slug": "accommodation",
+      "label": "Accommodation",
+      "label_zh_hant": "住宿",
+      "order": 9
+    }
+  ],
+  "mapping": {
+    "伴手禮 (甜點)": "snacks-souvenirs",
+    "伴手禮 (調味料/料理包)": "snacks-souvenirs",
+    "伴手禮 (零食)": "snacks-souvenirs",
+    "住宿": "accommodation",
+    "住宿、提供兩張床、浴缸、自助櫃台、公共廚房": "accommodation",
+    "保暖服飾": "fashion-apparel",
+    "修飾臉型、時尚配件": "accessories-bags",
+    "健康食品": "beauty-wellness",
+    "室內噴霧、手部保養、衣物除味": "beauty-wellness",
+    "室內購物免受凍、集合多個熱門品牌": "shopping-spots",
+    "居家服、親子裝購物": "fashion-apparel",
+    "居家生活用品": "home-lifestyle",
+    "平價且具設計感之服飾購物": "fashion-apparel",
+    "批發風格飾品、衣服、包包購物": "shopping-spots",
+    "收納電腦": "home-lifestyle",
+    "改善細紋、毛孔、緊緻肌膚、改善暗沉": "beauty-wellness",
+    "文化體驗": "attractions-experiences",
+    "時尚包款": "accessories-bags",
+    "時尚穿搭/鞋類": "fashion-apparel",
+    "時尚配件": "accessories-bags",
+    "時尚配件/遮陽": "accessories-bags",
+    "景點 (看飛機/休憩)": "attractions-experiences",
+    "氣質穿搭、高質感服飾購物": "fashion-apparel",
+    "沖泡飲品": "snacks-souvenirs",
+    "流行服飾購物": "fashion-apparel",
+    "熟食": "snacks-souvenirs",
+    "熟食/泡麵": "snacks-souvenirs",
+    "生活用品": "home-lifestyle",
+    "生鮮水果": "snacks-souvenirs",
+    "眼部護理 / 美白保濕、補充膠原蛋白": "beauty-wellness",
+    "緊緻毛孔、美白、抗老、刺激膠原蛋白增生": "beauty-wellness",
+    "美妝護膚": "beauty-wellness",
+    "美食品嚐": "food-dining",
+    "美食料理": "food-dining",
+    "美食點心": "food-dining",
+    "補充膠原蛋白、增加肌膚彈性、防止細紋加深": "beauty-wellness",
+    "觀光交通": "attractions-experiences",
+    "觀光景點": "attractions-experiences",
+    "觀光體驗": "attractions-experiences",
+    "適合一人用餐的韓式午餐": "food-dining",
+    "酒精飲料": "snacks-souvenirs",
+    "零嘴手信": "snacks-souvenirs",
+    "零食": "snacks-souvenirs",
+    "零食/伴手禮": "snacks-souvenirs",
+    "韓式餐廳美食": "food-dining",
+    "餐飲": "food-dining",
+    "餐飲 (拉麵)": "food-dining",
+    "餐飲 (蕎麥麵專賣)": "food-dining",
+    "餐飲 (配菜)": "food-dining",
+    "餐飲區 (拉麵專門店聚集地)": "food-dining"
+  }
+}

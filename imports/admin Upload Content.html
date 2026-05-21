@@ -1,0 +1,267 @@
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aero Canvas - Data Upload Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "error-dim": "#67040d",
+            "on-background": "#2a343a",
+            "on-tertiary-fixed": "#0b334f",
+            "secondary-fixed": "#cde7eb",
+            "primary-container": "#89e9f6",
+            "on-surface-variant": "#566167",
+            "surface-variant": "#d9e4ec",
+            "primary-fixed-dim": "#7adae7",
+            "on-primary-container": "#00555d",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary-fixed": "#2b4347",
+            "tertiary-fixed-dim": "#a0c2e4",
+            "surface-bright": "#f6fafe",
+            "error": "#a83836",
+            "error-container": "#fa746f",
+            "outline-variant": "#a9b3bb",
+            "on-secondary": "#eafcff",
+            "tertiary": "#416280",
+            "tertiary-dim": "#345674",
+            "inverse-on-surface": "#999da1",
+            "primary": "#006973",
+            "secondary-fixed-dim": "#bfd9dd",
+            "tertiary-container": "#aed0f3",
+            "on-tertiary-container": "#244764",
+            "primary-fixed": "#89e9f6",
+            "inverse-surface": "#0a0f12",
+            "on-error": "#fff7f6",
+            "on-tertiary": "#f6f9ff",
+            "on-primary": "#eafcff",
+            "on-primary-fixed": "#004147",
+            "inverse-primary": "#89e9f6",
+            "secondary": "#4b6367",
+            "surface-container-low": "#eef4fa",
+            "surface-tint": "#006973",
+            "surface-dim": "#d1dce3",
+            "surface-container-high": "#e1e9f0",
+            "background": "#f6fafe",
+            "on-secondary-container": "#3d5659",
+            "secondary-container": "#cde7eb",
+            "on-tertiary-fixed-variant": "#2e506d",
+            "on-surface": "#2a343a",
+            "surface-container": "#e7eff5",
+            "surface-container-highest": "#d9e4ec",
+            "secondary-dim": "#3f575b",
+            "on-primary-fixed-variant": "#006069",
+            "tertiary-fixed": "#aed0f3",
+            "primary-dim": "#005c65",
+            "outline": "#727c83",
+            "on-secondary-fixed-variant": "#476063",
+            "surface": "#f6fafe",
+            "on-error-container": "#6e0a12"
+          },
+          fontFamily: {
+            "headline": ["Plus Jakarta Sans"],
+            "body": ["Plus Jakarta Sans"],
+            "label": ["Plus Jakarta Sans"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f6fafe; color: #2a343a; }
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+    .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+    .custom-scrollbar::-webkit-scrollbar-thumb { background: #d9e4ec; border-radius: 10px; }
+  </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- SideNavBar Mapping -->
+<aside class="h-screen w-64 fixed left-0 top-0 z-40 bg-slate-50 dark:bg-slate-950 flex flex-col py-6 px-4 space-y-2 tonal-layering">
+<div class="px-4 mb-8">
+<h1 class="text-lg font-black text-cyan-900 dark:text-cyan-100">Aero Admin</h1>
+<p class="text-xs font-medium text-cyan-800/60 dark:text-cyan-400/60 uppercase tracking-widest">Discovery Portal</p>
+</div>
+<nav class="flex-1 space-y-1">
+<!-- Active Tab: Upload Data -->
+<a class="bg-cyan-100/50 dark:bg-cyan-900/30 text-cyan-800 dark:text-cyan-200 rounded-lg px-4 py-3 flex items-center gap-3 transition-all duration-200 hover:scale-[1.01]" href="#">
+<span class="material-symbols-outlined" data-icon="cloud_upload">cloud_upload</span>
+<span class="font-medium text-sm">Upload Data</span>
+</a>
+<a class="text-slate-600 dark:text-slate-400 px-4 py-3 flex items-center gap-3 transition-all duration-300 hover:translate-x-1 hover:text-cyan-700 dark:hover:text-cyan-300" href="#">
+<span class="material-symbols-outlined" data-icon="edit_document">edit_document</span>
+<span class="font-medium text-sm">Manage Content</span>
+</a>
+</nav>
+<div class="pt-6 mt-6 border-t border-slate-200 dark:border-slate-800 space-y-1">
+<div class="flex items-center gap-3 px-4 mb-4">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="Admin Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuWFRXsMLCqrPzzVpHX-Y8IeJF7rug44g52SN4mHlXMUrlbuP6BFVmsEL8W-N5o25K8ztRwad6hLlwRnxiiCHF6sE3XAoFoYaJKvpGZhh3ckEi8k7Qgpt141boClM9ZRCmBXYhWLTQYV4i5tF4sd7AnXsIXFxhUc-hrVb48PHqAVq80Z5YovCxuzSd_P5tsmVxzBPPzQcQk_ma361bnkNgVdcWs4TzNPFIcnXi4ilWQ-rnuQaWa9LZ9lVJvvqIJiba_KI5rtvmN44"/>
+</div>
+<div class="flex flex-col">
+<span class="text-xs font-bold text-on-surface">System Admin</span>
+<span class="text-[10px] text-on-surface-variant">Active Session</span>
+</div>
+</div>
+<a class="text-slate-600 dark:text-slate-400 px-4 py-3 flex items-center gap-3 transition-all duration-300 hover:translate-x-1 hover:text-cyan-700" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-medium text-sm">Support</span>
+</a>
+<a class="text-slate-600 dark:text-slate-400 px-4 py-3 flex items-center gap-3 transition-all duration-300 hover:translate-x-1 hover:text-cyan-700" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-medium text-sm">Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 min-h-screen">
+<!-- TopAppBar Mapping -->
+<header class="bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl sticky top-0 z-50 flex justify-between items-center w-full px-8 h-16 shadow-[0_12px_32px_-8px_rgba(42,52,58,0.08)]">
+<div class="flex items-center gap-4">
+<h2 class="text-xl font-bold tracking-tight text-cyan-900 dark:text-cyan-100">Aero Canvas</h2>
+<div class="h-4 w-[1px] bg-outline-variant/30"></div>
+<span class="text-sm font-medium text-on-surface-variant">Data Ingestion Engine</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-slate-100/50 transition-all Active:scale-95">
+<span class="material-symbols-outlined text-slate-500" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-slate-100/50 transition-all Active:scale-95">
+<span class="material-symbols-outlined text-slate-500" data-icon="settings">settings</span>
+</button>
+</div>
+</header>
+<!-- Content Area -->
+<div class="p-10 max-w-7xl mx-auto space-y-10">
+<!-- Editorial Header Section -->
+<section class="space-y-2">
+<span class="text-[10px] font-bold tracking-[0.2em] text-primary uppercase">Infrastructure / Ingestion</span>
+<h3 class="text-4xl font-extrabold tracking-tight text-on-surface">Synchronize Destination Data</h3>
+<p class="text-on-surface-variant max-w-2xl text-lg leading-relaxed">
+          Streamline your global content updates. Paste your raw structured data below to populate the Aero Canvas travel ecosystem with new experiences.
+        </p>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+<!-- Main Form: Bento Style -->
+<div class="lg:col-span-2 space-y-6">
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_12px_32px_-8px_rgba(42,52,58,0.08)] border border-outline-variant/10 transition-all hover:scale-[1.005]">
+<div class="flex justify-between items-center mb-6">
+<label class="block text-sm font-bold text-on-surface uppercase tracking-wider">Raw Data Entry</label>
+<div class="flex gap-2">
+<span class="px-2 py-1 rounded bg-secondary-container text-on-secondary-container text-[10px] font-bold">CSV Supported</span>
+<span class="px-2 py-1 rounded bg-secondary-container text-on-secondary-container text-[10px] font-bold">TSV Supported</span>
+</div>
+</div>
+<textarea class="w-full h-80 bg-surface-container-low border-none rounded-lg p-6 font-mono text-sm focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all custom-scrollbar resize-none outline-none" placeholder="Name	Category	Region	District	Image URL	Rating
+Grand Canyon	Nature	Southwest	Arizona	https://image-url.com/gc	4.9
+Louvre Museum	Culture	Europe	Paris	https://image-url.com/louvre	4.8"></textarea>
+<div class="mt-8 flex items-center justify-between">
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="info">info</span>
+<span class="text-xs">Data is validated before commit. Duplicate entries will be updated.</span>
+</div>
+<button class="px-8 py-4 bg-primary text-on-primary rounded-xl font-bold flex items-center gap-3 hover:shadow-lg transition-all active:scale-95 bg-gradient-to-br from-primary to-primary-dim">
+<span class="material-symbols-outlined" data-icon="cloud_upload">cloud_upload</span>
+                Upload to Database
+              </button>
+</div>
+</div>
+<!-- Status Indicator Area -->
+<div class="bg-surface-container-high/50 p-6 rounded-xl flex items-center justify-between border border-outline-variant/10">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined" data-icon="sync">sync</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">System Status: Ready</p>
+<p class="text-xs text-on-surface-variant">Last successful upload: 14 minutes ago</p>
+</div>
+</div>
+<div class="w-48 h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="w-0 h-full bg-primary rounded-full transition-all duration-700"></div>
+</div>
+</div>
+</div>
+<!-- Right Side: Instructions & Specs -->
+<div class="space-y-6">
+<div class="bg-surface-container-low p-8 rounded-xl space-y-6">
+<h4 class="font-bold text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="rule">rule</span>
+              Formatting Specs
+            </h4>
+<ul class="space-y-4">
+<li class="flex gap-4">
+<div class="shrink-0 w-6 h-6 rounded-md bg-white border border-outline-variant/20 flex items-center justify-center text-[10px] font-black">1</div>
+<div>
+<p class="text-sm font-bold">Header Row Required</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">The first line must contain the exact column names: Name, Category, Region, District, Image URL, Rating.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="shrink-0 w-6 h-6 rounded-md bg-white border border-outline-variant/20 flex items-center justify-center text-[10px] font-black">2</div>
+<div>
+<p class="text-sm font-bold">Delimiters</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">Use Tabs (TSV) or Commas (CSV). Tab-separation is preferred for handling text with punctuation.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="shrink-0 w-6 h-6 rounded-md bg-white border border-outline-variant/20 flex items-center justify-center text-[10px] font-black">3</div>
+<div>
+<p class="text-sm font-bold">Image Validation</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">URLs must be absolute and point directly to high-resolution JPEG, PNG, or WEBP assets.</p>
+</div>
+</li>
+</ul>
+<div class="pt-6 border-t border-outline-variant/10">
+<div class="bg-primary-container/30 p-4 rounded-lg">
+<h5 class="text-[10px] font-black text-on-primary-container uppercase tracking-widest mb-2">Example Record</h5>
+<code class="text-[11px] block leading-relaxed text-on-primary-container">
+                  Eiffel Tower, Landmark, Europe, Paris, img.aero/eiffel, 4.9
+                </code>
+</div>
+</div>
+</div>
+<!-- Quick Actions / Context -->
+<div class="relative h-48 rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="luxury travel destination photography with soft ethereal lighting and modern architectural elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArKmWiAjulnfV5u60QPp6M7RGiZJVSePyIMDkOWNOogXBzNs-vVG5aXiiHegiYOpwiwR_12paYknKBfyl-VQ9pfrmEX_M_3Qk62oMiAhUCvvtX99ohHVIXAwa48gKbJ4mc5G8pWTuX3FHH36Jz3qYgdWB2rzjXsTTox3IDio4OkYNotomAIk8lbKbL_Y-DegFEtNKgFtXIxafhoPazb1kqkWJq1vap02ZvZbg_r5PxlG-Gll23LYrE0K46RRvi74wq2ZsCIULlTa8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6">
+<span class="text-[10px] font-bold text-white/60 uppercase tracking-widest mb-1">Visual Preview</span>
+<p class="text-white text-sm font-medium leading-snug">Ensure your data matches the Aerostatic Horizon aesthetic.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Info -->
+<footer class="pt-12 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-xs text-on-surface-variant">© 2024 Aero Canvas Admin Portal. All uploads are logged for audit purposes.</p>
+<div class="flex gap-8">
+<a class="text-xs font-bold text-on-surface-variant hover:text-primary transition-colors" href="#">Documentation</a>
+<a class="text-xs font-bold text-on-surface-variant hover:text-primary transition-colors" href="#">API Reference</a>
+<a class="text-xs font-bold text-on-surface-variant hover:text-primary transition-colors" href="#">Security Policy</a>
+</div>
+</footer>
+</div>
+</main>
+<!-- Mobile Bottom Nav - Hidden on desktop as per Shell Visibility Rule -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 h-16 bg-white/70 backdrop-blur-xl border-t border-transparent flex justify-around items-center z-50">
+<a class="flex flex-col items-center gap-1 text-cyan-800" href="#">
+<span class="material-symbols-outlined" data-icon="cloud_upload">cloud_upload</span>
+<span class="text-[10px] font-bold uppercase">Upload</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined" data-icon="edit_document">edit_document</span>
+<span class="text-[10px] font-bold uppercase">Manage</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-[10px] font-bold uppercase">Settings</span>
+</a>
+</nav>
+</body></html>

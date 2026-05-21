@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aero Admin - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-container": "#3d5659",
+              "on-tertiary-fixed-variant": "#2e506d",
+              "surface-container": "#e7eff5",
+              "error-container": "#fa746f",
+              "surface-container-high": "#e1e9f0",
+              "on-primary-fixed": "#004147",
+              "tertiary-fixed": "#aed0f3",
+              "tertiary-dim": "#345674",
+              "secondary-fixed": "#cde7eb",
+              "surface-tint": "#006973",
+              "inverse-surface": "#0a0f12",
+              "outline-variant": "#a9b3bb",
+              "inverse-on-surface": "#999da1",
+              "on-tertiary-container": "#244764",
+              "inverse-primary": "#89e9f6",
+              "error-dim": "#67040d",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#f6fafe",
+              "primary-dim": "#005c65",
+              "on-tertiary-fixed": "#0b334f",
+              "on-background": "#2a343a",
+              "error": "#a83836",
+              "surface-container-low": "#eef4fa",
+              "primary": "#006973",
+              "primary-fixed": "#89e9f6",
+              "tertiary-container": "#aed0f3",
+              "on-surface-variant": "#566167",
+              "on-secondary-fixed-variant": "#476063",
+              "background": "#f6fafe",
+              "on-primary": "#eafcff",
+              "on-error-container": "#6e0a12",
+              "secondary-fixed-dim": "#bfd9dd",
+              "on-tertiary": "#f6f9ff",
+              "primary-fixed-dim": "#7adae7",
+              "secondary": "#4b6367",
+              "surface-variant": "#d9e4ec",
+              "outline": "#727c83",
+              "on-secondary-fixed": "#2b4347",
+              "surface-dim": "#d1dce3",
+              "on-error": "#fff7f6",
+              "secondary-container": "#cde7eb",
+              "surface-container-highest": "#d9e4ec",
+              "secondary-dim": "#3f575b",
+              "tertiary": "#416280",
+              "on-secondary": "#eafcff",
+              "on-surface": "#2a343a",
+              "tertiary-fixed-dim": "#a0c2e4",
+              "on-primary-fixed-variant": "#006069",
+              "on-primary-container": "#00555d",
+              "surface": "#f6fafe",
+              "primary-container": "#89e9f6"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ethereal-blur {
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+        .ambient-shadow {
+            box-shadow: 0 12px 32px -8px rgba(42, 52, 58, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col relative overflow-x-hidden">
+<!-- Background Decoration -->
+<div class="fixed inset-0 z-0 overflow-hidden pointer-events-none">
+<div class="absolute -top-[10%] -left-[10%] w-[60%] h-[60%] rounded-full bg-primary-container opacity-20 blur-[120px]"></div>
+<div class="absolute top-[20%] -right-[5%] w-[40%] h-[40%] rounded-full bg-tertiary-container opacity-10 blur-[100px]"></div>
+<img class="absolute inset-0 w-full h-full object-cover opacity-5 mix-blend-multiply" data-alt="Minimalist architectural detail of a modern airport terminal with soft morning light and clean white steel structures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx4B4ZGq_CnJVufjEINzUy_CL0ZgNlTjFXQxZ7waKyy1ZrJe4OfXpT_u0QO8BXnLNZy0_-SzYM4FW2TmmWCb26pJ-TzDCBt-K_UGtTaYKIJOfIGdyNxd4B_dPdxcwZfM4K-mUdK8UVXxouObaks80myaSOKVeUsiyXmPCSbrOIlxbvL2jIgogndv0J7oqgTsxeBL9wqlxQW7UGqdM8gwAPjmY6-f6OJBrevc8pnoKG5L7_MZrrU0yrVT0QFaTk2cZ2K21kHWfkpsQ"/>
+</div>
+<!-- TopNavBar -->
+<header class="z-20 w-full top-0 left-0 bg-transparent">
+<nav class="flex justify-between items-center px-8 py-6 w-full max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-cyan-900 dark:text-cyan-100 tracking-tighter font-plus-jakarta-sans tracking-tight">
+                Aero Admin
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-cyan-800 dark:text-cyan-400 font-semibold transition-colors hover:text-cyan-600" href="#">Portal</a>
+<a class="text-slate-500 dark:text-slate-400 transition-colors hover:text-cyan-600" href="#">Support</a>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-cyan-800">menu</span>
+</div>
+</nav>
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex items-center justify-center px-6 py-12 z-10">
+<div class="w-full max-w-md">
+<!-- Login Card -->
+<div class="bg-surface-container-lowest/80 ethereal-blur ambient-shadow rounded-xl p-8 md:p-10 border border-outline-variant/10">
+<div class="mb-10 text-center">
+<h1 class="text-3xl font-extrabold text-on-background tracking-tight mb-2">Admin Access</h1>
+<p class="text-on-surface-variant text-sm font-medium opacity-80 uppercase tracking-widest">The Ethereal Traveler Portal</p>
+</div>
+<form action="#" class="space-y-6" method="POST">
+<div>
+<label class="block text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-2 px-1" for="email">Email Address</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant/20 focus:border-primary focus:ring-0 px-4 py-3 rounded-lg text-on-surface placeholder:text-outline transition-all duration-300" id="email" name="email" placeholder="admin@ethereal-traveler.com" required="" type="email"/>
+</div>
+<div>
+<label class="block text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-2 px-1" for="password">Password</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant/20 focus:border-primary focus:ring-0 px-4 py-3 rounded-lg text-on-surface placeholder:text-outline transition-all duration-300" id="password" name="password" placeholder="••••••••" required="" type="password"/>
+</div>
+<div class="pt-2">
+<button class="w-full bg-primary hover:bg-primary-dim text-on-primary font-bold py-4 rounded-lg transition-all transform active:scale-95 shadow-lg shadow-primary/20" type="submit">
+                            Login
+                        </button>
+</div>
+</form>
+<div class="mt-8 text-center">
+<a class="text-sm font-medium text-primary hover:text-primary-dim transition-colors" href="#">
+                        Forgot Password?
+                    </a>
+</div>
+</div>
+<!-- Accessibility Note (Subtle) -->
+<p class="mt-8 text-center text-xs text-on-surface-variant/60 font-medium tracking-wide">
+                Secured by Aero Global Authentication
+            </p>
+</div>
+</main>
+<!-- Footer -->
+<footer class="z-10 bg-transparent w-full bottom-0">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-10 w-full max-w-7xl mx-auto opacity-60">
+<div class="text-xs font-plus-jakarta-sans uppercase tracking-widest text-cyan-800 dark:text-cyan-400 mb-6 md:mb-0">
+                © 2024 The Ethereal Traveler. All rights reserved.
+            </div>
+<div class="flex gap-8">
+<a class="text-xs font-plus-jakarta-sans uppercase tracking-widest text-slate-400 dark:text-slate-500 hover:text-cyan-700 dark:hover:text-cyan-200 transition-colors" href="#">Privacy Policy</a>
+<a class="text-xs font-plus-jakarta-sans uppercase tracking-widest text-slate-400 dark:text-slate-500 hover:text-cyan-700 dark:hover:text-cyan-200 transition-colors" href="#">Terms of Service</a>
+<a class="text-xs font-plus-jakarta-sans uppercase tracking-widest text-slate-400 dark:text-slate-500 hover:text-cyan-700 dark:hover:text-cyan-200 transition-colors" href="#">Security</a>
+</div>
+</div>
+</footer>
+</body></html>

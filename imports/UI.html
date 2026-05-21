@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary": "#416280",
+              "error-container": "#fa746f",
+              "secondary-fixed-dim": "#bfd9dd",
+              "inverse-on-surface": "#999da1",
+              "primary-fixed-dim": "#7adae7",
+              "on-tertiary": "#f6f9ff",
+              "secondary-container": "#cde7eb",
+              "secondary": "#4b6367",
+              "on-primary": "#eafcff",
+              "surface-container-highest": "#d9e4ec",
+              "surface-bright": "#f6fafe",
+              "primary-container": "#89e9f6",
+              "on-surface-variant": "#566167",
+              "on-primary-fixed": "#004147",
+              "on-secondary-fixed-variant": "#476063",
+              "surface-container": "#e7eff5",
+              "surface-tint": "#006973",
+              "on-primary-container": "#00555d",
+              "surface-container-low": "#eef4fa",
+              "surface-dim": "#d1dce3",
+              "on-primary-fixed-variant": "#006069",
+              "tertiary-fixed": "#aed0f3",
+              "error": "#a83836",
+              "tertiary-dim": "#345674",
+              "on-background": "#2a343a",
+              "secondary-dim": "#3f575b",
+              "tertiary-container": "#aed0f3",
+              "secondary-fixed": "#cde7eb",
+              "on-error-container": "#6e0a12",
+              "primary-fixed": "#89e9f6",
+              "inverse-primary": "#89e9f6",
+              "on-secondary-container": "#3d5659",
+              "surface-container-high": "#e1e9f0",
+              "outline": "#727c83",
+              "primary": "#006973",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed-variant": "#2e506d",
+              "primary-dim": "#005c65",
+              "outline-variant": "#a9b3bb",
+              "surface-variant": "#d9e4ec",
+              "on-surface": "#2a343a",
+              "on-tertiary-container": "#244764",
+              "on-secondary-fixed": "#2b4347",
+              "on-tertiary-fixed": "#0b334f",
+              "error-dim": "#67040d",
+              "background": "#f6fafe",
+              "tertiary-fixed-dim": "#a0c2e4",
+              "surface": "#f6fafe",
+              "inverse-surface": "#0a0f12",
+              "on-secondary": "#eafcff",
+              "on-error": "#fff7f6"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f6fafe;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="text-on-surface antialiased">
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_12px_32px_-8px_rgba(42,52,58,0.08)]">
+<div class="flex justify-between items-center px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-cyan-900">Ethereal Traveler</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-500 hover:text-cyan-700 transition-colors" href="#">Destinations</a>
+<a class="text-slate-500 hover:text-cyan-700 transition-colors" href="#">Itineraries</a>
+<a class="text-cyan-800 font-semibold border-b-2 border-cyan-800 pb-1" href="#">Journal</a>
+</div>
+<div class="flex items-center space-x-4">
+<div class="relative group hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-high border-none rounded-full w-64 focus:ring-2 focus:ring-primary/20 transition-all text-sm" placeholder="Search experiences..." type="text"/>
+</div>
+<button class="p-2 hover:bg-slate-100/50 rounded-lg transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined text-cyan-800">notifications</span>
+</button>
+<button class="p-2 hover:bg-slate-100/50 rounded-lg transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined text-cyan-800">account_circle</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-32 px-6 lg:px-12 max-w-screen-2xl mx-auto">
+<header class="mb-12">
+<div class="max-w-3xl mb-10">
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter text-on-surface mb-6 leading-[1.1]">
+                    The Art of <span class="text-primary italic font-light">Presence</span>.
+                </h1>
+<p class="text-lg text-on-surface-variant leading-relaxed max-w-2xl">
+                    Discover hand-curated journeys that prioritize soul over sightseeing. Our editorial selection focuses on architectural marvels, hidden nature retreats, and cultural immersion.
+                </p>
+</div>
+<div class="flex items-center space-x-3 overflow-x-auto no-scrollbar pb-4 -mx-2 px-2">
+<button class="px-6 py-2.5 bg-primary text-on-primary rounded-full text-sm font-semibold tracking-wide shadow-lg shadow-primary/20 whitespace-nowrap">All Collections</button>
+<button class="px-6 py-2.5 bg-secondary-container text-on-secondary-container rounded-full text-sm font-medium hover:bg-surface-container-highest transition-colors whitespace-nowrap">Alpine Living</button>
+<button class="px-6 py-2.5 bg-secondary-container text-on-secondary-container rounded-full text-sm font-medium hover:bg-surface-container-highest transition-colors whitespace-nowrap">Coastal Serenity</button>
+<button class="px-6 py-2.5 bg-secondary-container text-on-secondary-container rounded-full text-sm font-medium hover:bg-surface-container-highest transition-colors whitespace-nowrap">Desert Modernism</button>
+<button class="px-6 py-2.5 bg-secondary-container text-on-secondary-container rounded-full text-sm font-medium hover:bg-surface-container-highest transition-colors whitespace-nowrap">Urban Sanctuary</button>
+<button class="px-6 py-2.5 bg-secondary-container text-on-secondary-container rounded-full text-sm font-medium hover:bg-surface-container-highest transition-colors whitespace-nowrap">Forest Bathing</button>
+</div>
+</header>
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+<article class="group bg-surface-container-lowest rounded-3xl overflow-hidden hover:shadow-[0_20px_48px_-12px_rgba(42,52,58,0.12)] transition-all duration-500 hover:-translate-y-1">
+<div class="relative h-[420px] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="dramatic jagged mountain peaks at twilight with mist rolling through a dark valley under a deep blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-W4AvpcYIpvoG476R_SAWfn7G8wR1CNQ0Z5ikbp_a8kOyfbu-Q401k4lKabNiDsYYggTOttg_zEZnf0xTrU6GMlCKwdjOQV1bwkfM4H-TJFklk5iPyK2YGymD5mGsCIZGzRfiaTwZV-TuVIdOX8Q2Yi3SRScObeEDhrHfdz_RlOEhYD3Up0lzv7yZy1zIrLJMu1lMTKo2l_KzJaaSl7EmPJmo7VT18nTLmOvqNrz3GaEgyxJ0JGDXkpxNwa_7Hf2b5OYOV2CBMuA"/>
+<div class="absolute top-6 left-6">
+<span class="px-4 py-1.5 bg-white/20 backdrop-blur-md text-white rounded-full text-[10px] font-bold uppercase tracking-widest">Alpine Living</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-bold tracking-tight text-on-surface leading-tight">Dolomite High Plateau Escape</h3>
+<div class="text-right">
+<p class="text-[10px] text-outline uppercase tracking-widest font-bold mb-1">From</p>
+<p class="text-xl font-bold text-primary">$1,250</p>
+</div>
+</div>
+<div class="flex items-center text-on-surface-variant text-sm mb-8 space-x-2">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<p>Val di Funes, Italy • <span class="text-secondary font-medium">Nordic Hideaways</span></p>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-bold flex items-center justify-center space-x-2 group-hover:bg-primary-dim transition-colors active:scale-95 duration-200 shadow-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+<span>Watch Video</span>
+</button>
+</div>
+</article>
+<article class="group bg-surface-container-lowest rounded-3xl overflow-hidden hover:shadow-[0_20px_48px_-12px_rgba(42,52,58,0.12)] transition-all duration-500 hover:-translate-y-1 mt-0 md:mt-12">
+<div class="relative h-[420px] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="tranquil tropical lagoon with crystal clear turquoise water reflecting lush palm trees and a bamboo jetty" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUhMezDilAliU0ZXI9D7CnxRMF9Ilcl8BgaFvG-v0DAvpeA3AuTq5PmrmmGrnqb8MbyinPC_odC2QJLqRLRchJ5tbRBnf3h51ydO_OF8mfglkWCmfVjy8I_I5TqYSG5fLAASddLnXPTlNWYvLLLk1r6L9Eo9MPTN_JWzjhCzC4zPYA-ekeQvo00mA8hvbIXmUXp1Ri5HZ4PNJ0rPH53Ax7f0065awlzrlNGe1iK-XriiZmjv9mWMao3aaljrJOxJZGpHA3YGiaFfU"/>
+<div class="absolute top-6 left-6">
+<span class="px-4 py-1.5 bg-white/20 backdrop-blur-md text-white rounded-full text-[10px] font-bold uppercase tracking-widest">Coastal Serenity</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-bold tracking-tight text-on-surface leading-tight">The Azure Archipelago Residency</h3>
+<div class="text-right">
+<p class="text-[10px] text-outline uppercase tracking-widest font-bold mb-1">From</p>
+<p class="text-xl font-bold text-primary">$2,800</p>
+</div>
+</div>
+<div class="flex items-center text-on-surface-variant text-sm mb-8 space-x-2">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<p>Raa Atoll, Maldives • <span class="text-secondary font-medium">Ethereal Resorts</span></p>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-bold flex items-center justify-center space-x-2 group-hover:bg-primary-dim transition-colors active:scale-95 duration-200 shadow-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+<span>Watch Video</span>
+</button>
+</div>
+</article>
+<article class="group bg-surface-container-lowest rounded-3xl overflow-hidden hover:shadow-[0_20px_48px_-12px_rgba(42,52,58,0.12)] transition-all duration-500 hover:-translate-y-1">
+<div class="relative h-[420px] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="wide shot of the Eiffel Tower framed by morning haze and minimalist Parisian architecture in soft grey tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEyeTD_dP1W75VqZakaEWEcZd5Ql-EMHDzQmdpiJ50hvdrBUoGxeO5G7zS1JHY229hPkFX12KFFCeJIl49klQUWYKFh-C0iLzl_TiC0d5iWP3IaCpP38c_mftTPbSfliB82iPCp4BxtYo958nSaCYQJtl3aAF91gfwSAFyFsAiJ04dfo6SheJlk4qBcYiPwnO9sfjToWlCRWt4ytLpJJfwa7VEdzcBPrBc9FwnaE6pBzUonnnUSHIxSsb23pn5yv5bPt8YRlefMcA"/>
+<div class="absolute top-6 left-6">
+<span class="px-4 py-1.5 bg-white/20 backdrop-blur-md text-white rounded-full text-[10px] font-bold uppercase tracking-widest">Urban Sanctuary</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-bold tracking-tight text-on-surface leading-tight">Haussmann Heritage Suite</h3>
+<div class="text-right">
+<p class="text-[10px] text-outline uppercase tracking-widest font-bold mb-1">From</p>
+<p class="text-xl font-bold text-primary">$950</p>
+</div>
+</div>
+<div class="flex items-center text-on-surface-variant text-sm mb-8 space-x-2">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<p>Paris, France • <span class="text-secondary font-medium">La Maison Atelier</span></p>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-bold flex items-center justify-center space-x-2 group-hover:bg-primary-dim transition-colors active:scale-95 duration-200 shadow-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+<span>Watch Video</span>
+</button>
+</div>
+</article>
+<article class="group bg-surface-container-lowest rounded-3xl overflow-hidden hover:shadow-[0_20px_48px_-12px_rgba(42,52,58,0.12)] transition-all duration-500 hover:-translate-y-1 mt-0 md:-mt-12 lg:mt-0">
+<div class="relative h-[420px] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="majestic suspension bridge leading into morning fog with golden sunlight hitting the cables and towers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTpo82PFWcTozieTdgUkD8yBx_hX-Nxkrt8cKnNCRKNICrs_enLIQCn9io2SALmRGkuyGACTOF-X7wofYwkYNlWJs65J0iGhcvX4HFs1mylWHVVEU-5i5OjP_DxpMA0cOrSyO9RfMFvYHz9SnCvaLIVkzFCJMYBlRvHjQSGkP_YTJ8CW0seT_zsvBVz9h8Kgz9XHMelQeChqUO-YcYIpBu0Do83sHmH3NcKM2erc9vRN-IIkvMUIpXHyXc2S4hWDCTmz6HJlcuYSI"/>
+<div class="absolute top-6 left-6">
+<span class="px-4 py-1.5 bg-white/20 backdrop-blur-md text-white rounded-full text-[10px] font-bold uppercase tracking-widest">Coastal Serenity</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-bold tracking-tight text-on-surface leading-tight">Golden Gate Mist Walk</h3>
+<div class="text-right">
+<p class="text-[10px] text-outline uppercase tracking-widest font-bold mb-1">From</p>
+<p class="text-xl font-bold text-primary">$180</p>
+</div>
+</div>
+<div class="flex items-center text-on-surface-variant text-sm mb-8 space-x-2">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<p>San Francisco, USA • <span class="text-secondary font-medium">Urban Explorers Co.</span></p>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-bold flex items-center justify-center space-x-2 group-hover:bg-primary-dim transition-colors active:scale-95 duration-200 shadow-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+<span>Watch Video</span>
+</button>
+</div>
+</article>
+<article class="group bg-surface-container-lowest rounded-3xl overflow-hidden hover:shadow-[0_20px_48px_-12px_rgba(42,52,58,0.12)] transition-all duration-500 hover:-translate-y-1">
+<div class="relative h-[420px] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="vibrant neon lights of a narrow Tokyo street at night with wet pavement reflecting colorful signs and lanterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcIE5PHpTjqdAWpji6hPBMFcin-1oMA7TvldpO4uweLt4LdcKChQ62t7pmKvk-SjX47vkF15WGSea3MdXJ2RQKTkI1iMM4Pkk9OEVzcDqzU3-8MU8yUp3DPDIgg69en1ufhv_jWkWbAZdsF4hSxgVoDoI3KQb2WW3KpnVUIQEJ065BEHSyKBQzksNNtGWm9TsIYw-rfeUDwzPuGO1Nt6d3__IIOWVZvY9gRlm1L1TcbKlQraiXNHAyyeFE-ghTzifLaOT-SxfNErY"/>
+<div class="absolute top-6 left-6">
+<span class="px-4 py-1.5 bg-white/20 backdrop-blur-md text-white rounded-full text-[10px] font-bold uppercase tracking-widest">Urban Sanctuary</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-bold tracking-tight text-on-surface leading-tight">Tokyo Neon Nocturne Tour</h3>
+<div class="text-right">
+<p class="text-[10px] text-outline uppercase tracking-widest font-bold mb-1">From</p>
+<p class="text-xl font-bold text-primary">$420</p>
+</div>
+</div>
+<div class="flex items-center text-on-surface-variant text-sm mb-8 space-x-2">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<p>Shibuya, Japan • <span class="text-secondary font-medium">Nightline Collective</span></p>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-bold flex items-center justify-center space-x-2 group-hover:bg-primary-dim transition-colors active:scale-95 duration-200 shadow-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+<span>Watch Video</span>
+</button>
+</div>
+</article>
+<article class="group bg-surface-container-lowest rounded-3xl overflow-hidden hover:shadow-[0_20px_48px_-12px_rgba(42,52,58,0.12)] transition-all duration-500 hover:-translate-y-1 mt-0 md:mt-12">
+<div class="relative h-[420px] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="peaceful lakeside cabin at sunrise with a mirror-like water surface reflecting autumn forest colors and soft mist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzVSzlFJGRDGcl7QNH32VqlLAQ57NrlLVL8XUg5GOcm3Ch7WFrxpGqkUt_-BtgYoHsU1y1lbti0HMqxIISdNAGD-3n-c9h2-_-JOvnm89pZ-lkYO_4twzXa7YXKvbIM0S4eT05ClfbAWo84632gsFHzYnsEyoNgzrZnpXd321CAgDkeBUdxmV4Tc5likfpnUsbfQ9Ke93nUZVG1OhqYYDFq7LO1BuW7HJPW0iltZB6ir9ggy-_WLisUQ4cwpgNiYFiABpc_6kF4MI"/>
+<div class="absolute top-6 left-6">
+<span class="px-4 py-1.5 bg-white/20 backdrop-blur-md text-white rounded-full text-[10px] font-bold uppercase tracking-widest">Forest Bathing</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-bold tracking-tight text-on-surface leading-tight">Mirror Lake Meditation Lodge</h3>
+<div class="text-right">
+<p class="text-[10px] text-outline uppercase tracking-widest font-bold mb-1">From</p>
+<p class="text-xl font-bold text-primary">$1,560</p>
+</div>
+</div>
+<div class="flex items-center text-on-surface-variant text-sm mb-8 space-x-2">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<p>Hallstatt, Austria • <span class="text-secondary font-medium">Soul Sanctuary</span></p>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-bold flex items-center justify-center space-x-2 group-hover:bg-primary-dim transition-colors active:scale-95 duration-200 shadow-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+<span>Watch Video</span>
+</button>
+</div>
+</article>
+</section>
+</main>
+<footer class="bg-surface-container-low pt-24 pb-12 px-6 lg:px-12 border-t border-outline-variant/10">
+<div class="max-w-screen-2xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+<div class="col-span-1 md:col-span-2">
+<h2 class="text-3xl font-extrabold tracking-tighter text-cyan-900 mb-6">Ethereal Traveler</h2>
+<p class="text-on-surface-variant max-w-sm mb-8 leading-relaxed">
+                        Curating the world's most evocative destinations for the modern wanderer. We believe in travel as a form of art and self-discovery.
+                    </p>
+<div class="flex space-x-6">
+<a class="text-outline hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-outline hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+<a class="text-outline hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">forum</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 uppercase tracking-widest text-xs">Explore</h4>
+<ul class="space-y-4 text-on-surface-variant text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Our Story</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Journal</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Destinations</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Curated Guides</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-6 uppercase tracking-widest text-xs">Contact</h4>
+<ul class="space-y-4 text-on-surface-variant text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Concierge Service</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Partnerships</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Support Center</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Newsletter</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-12 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center text-xs font-bold tracking-widest uppercase text-outline">
+<p>© 2024 Ethereal Traveler. All rights reserved.</p>
+<div class="flex space-x-8 mt-6 md:mt-0">
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms</a>
+<a class="hover:text-primary transition-colors" href="#">Cookies</a>
+</div>
+</div>
+</div>
+</footer>
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-6 pb-6 pt-3 bg-white/80 backdrop-blur-2xl z-50 shadow-[0_-8px_24px_-6px_rgba(0,0,0,0.04)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-cyan-800 bg-cyan-50 rounded-2xl px-5 py-2" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="text-[11px] font-medium uppercase tracking-widest">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2" href="#">
+<span class="material-symbols-outlined mb-1">search</span>
+<span class="text-[11px] font-medium uppercase tracking-widest">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2" href="#">
+<span class="material-symbols-outlined mb-1">bookmark</span>
+<span class="text-[11px] font-medium uppercase tracking-widest">Saved</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="text-[11px] font-medium uppercase tracking-widest">Profile</span>
+</a>
+</nav>
+</body></html>
